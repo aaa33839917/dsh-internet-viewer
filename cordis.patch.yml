@@ -1,0 +1,13 @@
+# @local/dsh-internet-viewer —— 多渠道联网搜索研究工具包（原 bing-search 改名，
+# 2026-12-20 收编为正式 bundle，使插件管理界面可见、可开关）。
+#
+# 单文件插件 internet-viewer.cjs（CJS，module.exports = { name, inject, apply }）
+# 注册 8 个工具：bing_search / bing_open / csdn_search / ddg_search /
+# github_search / code_search / http_request / archive_lookup。
+# 只写入 host `tools` registry 与 `systemPrompt`，不发布任何 service，
+# 因此 host 平面插入无需 isolate realm；bundle patch 层对全部 agent 模式生效，
+# 与原 home 补丁 insert 的覆盖面一致。
+- insert:
+    # id = 运行时插件标识；name = npm 包名，必须与 package.json name 一致。
+    - id: tool-internet-viewer
+      name: "@local/dsh-internet-viewer"
