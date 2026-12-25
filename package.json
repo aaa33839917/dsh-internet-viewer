@@ -1,0 +1,46 @@
+{
+  "name": "@local/dsh-internet-viewer",
+  "displayName": "全网搜索研究工具包",
+  "description": "多渠道联网搜索与网页阅读工具集：bing_search（必应抓取）、bing_open（全文阅读）、csdn_search、ddg_search、github_search、code_search、http_request、archive_lookup。Host 平面注册，无客户端 UI。",
+  "version": "1.0.0",
+  "author": {
+    "name": "aaa33839917"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "search",
+    "web-search",
+    "research",
+    "csdn",
+    "github"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "main": "internet-viewer.cjs",
+  "exports": {
+    ".": "./internet-viewer.cjs",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "internet-viewer.cjs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaa33839917/dsh-internet-viewer.git"
+  }
+}
